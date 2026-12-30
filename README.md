@@ -87,17 +87,11 @@ Marks are entered out of 500.
 
 ## Screenshots
 
-> Replace these placeholders with your own images.
-
-| Screen | File to add |
-|---|---|
-| Dashboard | `assets/screenshots/dashboard.png` |
-| Student list | `assets/screenshots/students.png` |
-| Add student form | `assets/screenshots/add-student.png` |
-
-<!-- After adding the files, show them like this:
 ![Dashboard](assets/screenshots/dashboard.png)
--->
+
+![Student list](assets/screenshots/students.png)
+
+![Add student form](assets/screenshots/add-student.png)
 
 ## Current Limitations
 
