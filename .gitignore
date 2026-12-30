@@ -1,0 +1,19 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Real student data must never be published
+data/*.db
+data/*.db-journal
+*.csv
+
+# Editor and Windows files
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini

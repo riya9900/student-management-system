@@ -1,0 +1,2 @@
+# No third-party packages are needed.
+# Everything used (tkinter, sqlite3, csv) comes with Python 3.10 or newer.
