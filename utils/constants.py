@@ -1,12 +1,16 @@
 """Fixed values used in many places. Change them here, once."""
 
+import sys 
 from pathlib import Path
 
 APP_NAME = "EduManage"
 APP_SUBTITLE = "Student Management System"
 
 # Built from this file's location, so the app works from any folder.
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if getattr(sys, "frozen", False):
+    PROJECT_ROOT = Path(sys.executable).parent
+else:
+    PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATABASE_PATH = PROJECT_ROOT / "data" / "students.db"
 
 DEPARTMENTS = [

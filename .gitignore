@@ -17,3 +17,7 @@ data/*.db-journal
 .claude/
 Thumbs.db
 desktop.ini
+
+build/
+dist/
+*.spec
