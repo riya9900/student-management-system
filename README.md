@@ -1,5 +1,10 @@
 # EduManage: Student Management System
 
+**[⬇ Download for Windows](https://github.com/riya9900/student-management-system/releases/latest/download/EduManage.exe)**
+
+Windows may warn about an unknown app, because the file is not digitally signed.
+
+
 A desktop application for a small college to manage student records, built with Python, Tkinter and SQLite.
 
 ## Features
